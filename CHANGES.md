@@ -13,7 +13,7 @@ The list has five parts:
   1. Bugs fixed by Shadowrun Defragged (ported here, with credit)
   2. Defragged's balance changes (optional)
   3. New bug fixes (not in Defragged)
-  4. Restorations: things the code meant to do but never did (off by default)
+  4. Restorations: things the code meant to do but never did (off by default, but for the greetings)
   5. New balance changes (off by default) and a faster start (on by default)
 
 Credits: the annotated disassembly and call-tree by rudosteiner
@@ -352,7 +352,7 @@ DECKING
 
 
 -----------------------------------------------------------------------------------------------
-4. Restorations (off by default)
+4. Restorations (off by default, but for the greetings)
 -----------------------------------------------------------------------------------------------
 
 Things the game's code clearly meant to do but never did. They change how the game plays, so
@@ -360,7 +360,7 @@ they're choices rather than fixes.
 
 - Corp scientists' floor hint: a persuaded scientist names the floor of the package you're after.
   The routine exists but is never called.
-- Gunderson's and Mortimer Reed's unused "back again" greetings. Normally they greet you as a
+- Gunderson's and Mortimer Reed's unused "back again" greetings. (On by default) Normally they greet you as a
   stranger every time. (Uses one spare byte of the save; old saves still load. With an old
   save, the first greeting plays once more before the "again" one.)
 - The Security Pass is taken back when you leave a building, as the code computes but never
