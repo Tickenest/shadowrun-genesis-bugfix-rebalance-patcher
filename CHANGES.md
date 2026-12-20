@@ -77,16 +77,20 @@ switched off: in our testing the game already turns such a shot into a miss earl
 2. Defragged's balance changes (optional; on in Defragged's full edition)
 -----------------------------------------------------------------------------------------------
 
-- Thon's spell and Hell Hound breath at force 5 instead of 6.
-- Rockskin can't push armour past 9 (Heavy Combat Armour + Rockskin made you immune to bullets).
-- Gas Vents toned down (SMGs became too strong once accessories worked).
+- Thon's spell and Hell Hound breath at force 5 instead of 6: one die fewer, and easier to resist.
+- Rockskin can't push armour past 9. A bullet does 10 boxes at most; Heavy Combat Armour stops 8 and
+  Rockskin 2, so together they made you immune to guns.
+- Gas Vents toned down, as SMGs became too strong once accessories worked. Recoil makes an SMG's
+  shots 3 harder. A Gas Vent III took off all 3 and a Gas Vent II 2. Now a III takes off 2 for the
+  first shot of a burst and 1 for the rest, and a II takes off 1.
 - A Power Focus adds its rating to every spell's dice (like a Spell Focus) instead of to Sorcery.
   Because it no longer adds to Sorcery, it also no longer helps resist drain or adds to the
   party's shared spell defence, and the Magic screen and the game menu show Sorcery without it.
 - Dermal Plating counts against physical spells and Hell Hound breath too.
-- A Protection Talisman adds its rank as resistance dice.
-- Tar Pit blocks a program until the run ends instead of erasing it; deck Storage upgrades
-  reworked to match.
+- A Protection Talisman adds its rank as resistance dice, instead of taking half its rank off each hit.
+- Tar Pit blocks a program until the run ends instead of erasing it.
+- Deck Storage upgrades reworked: two of 50 Mp for each point of MPCP, whatever the deck came with. The
+  first costs 200 nuyen, and each one after that 150 more. The Excalibur starts with 1,250 Mp, not 1,000.
 
 
 -----------------------------------------------------------------------------------------------
