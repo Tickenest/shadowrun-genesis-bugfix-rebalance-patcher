@@ -1,0 +1,9 @@
+# ROMs, saves and patched games never go in this repository
+*.bin
+*.smd
+*.gen
+*.srm
+*.sav
+*.ips
+*.zip
+Shadowrun*.md
