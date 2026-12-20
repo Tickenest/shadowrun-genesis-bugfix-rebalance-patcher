@@ -314,6 +314,11 @@ DECKING
   A node's attempts get two thirds of your pool. Visiting the deck screen from the node put back
   the half-pool setting, so every attempt afterwards rolled with half.
 
+- The "Double Retreat" trick skipped a node's IC.
+  Retreat from a cleared node's own menu put you straight into the next node's menu without meeting its IC. So you could enter
+  a guarded node, Retreat to the cleared node you came from, Retreat again, and use the guarded node freely. Now its IC is
+  waiting, as on any other arrival.
+
 - After a successful Relocate, the next Trace IC met, in any later node or run, derezzed on its
   own with no roll.
 
