@@ -25,9 +25,10 @@ To change your mind later, load the patched ROM again: the patcher finds what's 
 
 - **Bug fixes,** from Invisibility that did nothing against guns to programs that kept running after you left the Matrix.
 - **Early game:** better jobs from Gunderson, more for your trouble from Reed and Strouther, treasure in the abandoned buildings, and Deckers who are better at decking.
+- **Corporate buildings:** locked safes with each corporation's own loot, passkeys that stop at level 3, raids with no job in hand, a database terminal that names the package's floor, shorter alarms, and karma for opening locks with Electronics.
 - **The Matrix:** optional changes to the A, B and C buttons, Smoke, Medic, Tar, karma and file prices.
 
-"Recommended" turns on nearly all the bug fixes, Defragged's balance changes, and a faster start: no SEGA and FASA screens, and a quicker title. "Early game rebalance" adds the early game changes to those: the jobs, the treasure, and the better Deckers. The other new balance changes are off until you tick them. [CHANGES.md](CHANGES.md) explains every one.
+"Recommended" turns on nearly all the bug fixes, Defragged's balance changes, and a faster start: no SEGA and FASA screens, and a quicker title. Two more buttons add to whatever is ticked: "+ Early game balance" the jobs, the treasure and the better Deckers; "+ Game balance" the corporate buildings' changes. The "Matrix options" tab's changes are each yours to tick. [CHANGES.md](CHANGES.md) explains every one.
 
 ## Getting started in the game
 
