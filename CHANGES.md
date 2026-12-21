@@ -209,6 +209,12 @@ ITEMS, MONEY AND SHOPS
   The safe meant to give its medkit or item to any runner with room, but only ever checked the
   leader.
 
+- Safes said "you find nothing" when no one could carry the find.
+  With every runner's inventory full (or clips that would take the leader past 20 spare), the find was lost without a word, and
+  the safe still made the floor's next safes more likely to be empty. Now the message names the
+  find and says no one has room, and that safe doesn't count against the floor. The find is
+  still lost; after a lift ride the safe holds a new roll.
+
 - Loot next to an item you couldn't take couldn't be picked up.
   After refusing one drop (full inventory, or 20 clips), the game lost track of where you were
   standing, so nuyen or clips beside it stayed on the ground.
