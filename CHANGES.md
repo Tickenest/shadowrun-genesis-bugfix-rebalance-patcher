@@ -188,6 +188,14 @@ ITEMS, MONEY AND SHOPS
   the later fee and greeting of every hired runner still standing. One who is down leaves as left behind. Off unless chosen, as it takes
   free help away.
 
+- Discarded armour could stay worn.
+  A runner's first armour carries no worn mark, so discarding it or giving it away left them wearing it, carried by no one.
+  Now armour comes off when it leaves, unless the runner keeps a spare of the same kind.
+
+- Equipping new armour took a second press, and the runner was left with none in between.
+  With armour on, Equip on another armour only took off the one worn; the old armour also kept its worn mark.
+  Now different armour goes on in one press. Equip on the armour already worn, or a spare of the same kind, still takes it off.
+
 - Answering "No" to Discard, or selling your equipped item, could later cost you your gun.
   Both set an "equipped item removed" flag that wasn't cleared afterwards. The next item removed
   for any reason (using up your last medkit, blasting a door with a grenade, the next sale) then
