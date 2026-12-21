@@ -465,6 +465,18 @@ THE MATRIX
   Protection Talisman or Combat Sense Spell Lock (the Talisman does nothing at level 1 without the Talisman change above). At Renraku you may find a datafile that goes onto
   your cyberdeck, for Roscoe to buy at 1,000 to 1,500 nuyen; with no deck or no room on it you get 300 nuyen. The patcher sets the least it sells for.
 
+- Karma for Electronics work.
+  Every 8 maglocked doors or locked safes opened with an Electronics roll, each runner gets 1 karma (adjustable, 2 to 15).
+  Passkeys that open a door outright, grenades and Security Terminals don't count. The count is saved; old saves load.
+
+- Shorter building alarms.
+  A building's alarm sounds for 25 seconds, not 40, while the lifts and the way out are shut and guards come instead of the
+  usual encounters. Being caught again starts it over, as before. Adjustable from 10 to 35 seconds (at 60 frames a second).
+
+- Search the database from a building's terminals.
+  The single terminals in corporate buildings offer Database beside Cyberspace: your best Computer against 5, 2 or more
+  successes name the package's floor, 1 finds nothing, none sets off the alarm. In the original only a random encounter's terminal did.
+
 - Corporate safes are locked.
   Open one with Electronics, much like a maglocked door (but no passkey or grenade opens it), or do well at a floor's Security Terminal and all that floor's
   safes unlock until you leave the building. Ares's second floor and Renraku's first have no terminal. Turning the maglocks off through the Matrix unlocks them too. A job's package is never in a locked safe (once taken, that safe locks like the rest after a lift ride), and the story's safes are never locked (once opened, after a lift ride one is an ordinary locked safe; the original gave a job's package again). The patcher sets the lock's level.
