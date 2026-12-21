@@ -407,6 +407,12 @@ THE MATRIX
   more often in such nodes. Now they lose none, one and one. The rating bars and the deck screen's
   dice bar count it the same way; the node's own menu is unchanged.
 
+- High-security nodes: choose what each colour costs. (Instead of the one above)
+  The same dice taken away, set by the node's colour: blue nodes take none in any case; green,
+  orange and red take 1, 2 and 3 in the original. You choose each (green 0-1, orange 0-2, red
+  0-3), each on its own. As given, green nodes take none and orange and red keep the original's. The
+  rating bars and the dice bar count it the same way; the node's own menu is unchanged.
+
 - Smoke lets you slip out of a fight.
   Smoke makes everything harder for both sides, which is rarely worth a turn. Now, while it's running,
   Sleaze and Deception work in the middle of a fight, and Smoke doesn't make them harder. Deception still
