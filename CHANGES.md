@@ -443,6 +443,37 @@ THE MATRIX
   On a Matrix job to bring back a file you could delete it as soon as you had it and still be paid. Now it must still be on your
   deck when you see the Johnson. Without it the job isn't paid, but that visit opens it again, with its passcode: fetch another copy, or give it up. The Johnson won't say why.
 
+- Electronics can spot corporate traps.
+  Hidden cameras, floor sensors and laser fields test your party's average Quickness. Now your party's best Electronics is used instead when it's higher.
+
+- Maglock Passkeys stop at level 3.
+  One level 5 passkey, 20,000 nuyen, opens every maglocked door in the original. Now no key counts as more than level 3, which still opens about three
+  quarters of the corporations' doors. On a better lock its level comes off the door's when you use Electronics. Hobbs and Max
+  sell level 2 and 3 keys in place of their level 4 and 5 ones. Level 2 now costs 20,000 to 25,000 nuyen and level 3 25,000 to 37,500, before any discount.
+
+- Better things in corporate safes.
+  A safe held at most 250 nuyen, or clips, a medkit, patches or grenades. Now some hold 300 to 1,000 nuyen: the most at Fuchi, which rarely
+  has a level 2 passkey or an Electronics Kit too. Ares has guns and grenades, Lone Star clips and medical supplies. Mitsuhama has Fetishes, Spell Foci no shop sells and, rarely, a level 1 Power Focus,
+  Protection Talisman or Combat Sense Spell Lock (the Talisman does nothing at level 1 without the Talisman change above). At Renraku you may find a datafile that goes onto
+  your cyberdeck, for Roscoe to buy at 1,000 to 1,500 nuyen; with no deck or no room on it you get 300 nuyen. The patcher sets the least it sells for.
+
+- Corporate safes are locked.
+  Open one with Electronics, much like a maglocked door (but no passkey or grenade opens it), or do well at a floor's Security Terminal and all that floor's
+  safes unlock until you leave the building. Ares's second floor and Renraku's first have no terminal. Turning the maglocks off through the Matrix unlocks them too. A job's package is never in a locked safe (once taken, that safe locks like the rest after a lift ride), and the story's safes are never locked (once opened, after a lift ride one is an ordinary locked safe; the original gave a job's package again). The patcher sets the lock's level.
+
+- Break into corporate buildings without a job.
+  With no job in hand (or only a ghoul bounty), a corporation's door, or Lone Star's, offers to break in. Inside it's as on a job, with
+  no package and no pay. Lone Star's heat rises as you break in: 1 for a corporation, 3 for Lone Star's offices (the patcher sets both).
+
+- A way out of Mitsuhama's back lift.
+  The only way out of its floors was a level 4 door. Now the door by the lift on the third and fourth floors is level 3, so a level 3 passkey always gets you out, and in to those rooms' safes.
+
+- Emptying a floor's safes makes the rest emptier.
+  Each safe opened on a floor should make the next there likelier to be empty, but the game looked only at the ground floor's count. Now each floor counts its own.
+
+- The Electronics Kit helps a little less.
+  With a kit each die on a maglock needs 4 or better, not 3. You still roll 2 more dice. The patcher sets both.
+
 - More karma for Reed's and Strouther's street jobs.
   Mortimer Reed's and Julius Strouther's escort and courier runs give 2 karma, not 1. Their gang fights give 3 karma and pay from 300 nuyen;
   they gave 2 and paid from 160 (Strouther) or 190 (Reed).
