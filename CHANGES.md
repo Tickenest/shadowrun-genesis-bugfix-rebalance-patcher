@@ -423,6 +423,7 @@ THE MATRIX
   the next program or node. Limits on those dice left A seldom better than B. Now Attack with A has no limit,
   but while you're on A your deck's Hardening takes nothing off a hit. C's defence has no limit either.
   B is unchanged. A deck with no Hardening, like the first one, gives up nothing extra on A.
+  On A, Attack's rating bar beside its slot shows the extra dice too (until 2026-12-21 it didn't).
 
 - More karma in the Matrix.
   The original gives a karma point for every 8 IC destroyed, and nothing for getting past IC with Deception,
@@ -478,7 +479,7 @@ THE MATRIX
   your cyberdeck, for Roscoe to buy at 1,000 to 1,500 nuyen; with no deck or no room on it you get 300 nuyen. The patcher sets the least it sells for.
 
 - Karma for Electronics work.
-  Every 8 maglocked doors or locked safes opened with an Electronics roll, each runner gets 1 karma (adjustable, 2 to 15).
+  Every 8 maglocked doors, locked safes or strongboxes opened with an Electronics roll, each runner gets 1 karma (adjustable, 2 to 15).
   Passkeys that open a door outright, grenades and Security Terminals don't count. The count is saved; old saves load.
 
 - Shorter building alarms.
@@ -542,6 +543,15 @@ THE MATRIX
 
 - Karma for finding treasure.
   The first treasure you pick up in an abandoned building after each job gives every runner 1 karma too.
+
+- Locked strongboxes.
+  About one treasure in three (35 in 100) is a locked strongbox. It looks like an ordinary find, but stepping onto it makes your best
+  Electronics try its lock, as at a locked door (a kit helps). It needs 2 successes, kept between tries: step off and back
+  on to try again. A try with no successes jams it for good. Inside: double the nuyen, or clips, medkits, grenades,
+  patches, a Predator, an Electronic Kit, an AK-97 or an HK227-S; in the Hell Hounds' building trauma patches, grenades,
+  an AK-97, a Roomsweeper, an Allegiance, a level 1 Power Focus or a Fetish. The message says what you found ("You open the strongbox: AK-97 SMG.");
+  with the leader's hands full it stays open, the same find waiting while you're still in the building.
+  Clips past 20 are lost, as with any clip you pick up; with 20 already, the box waits.
 
 The numbers in these job and street options (pay, chances, how often, how many) can be changed in the patcher; those given are its defaults.
 
