@@ -453,6 +453,11 @@ THE MATRIX
   first roll its rating against your Masking. Against rating 5, with no alert, you keep the program 40% of the time at Masking 6
   and 87% at 12; at 3, hardly ever. An alert makes it harder.
 
+- Delete programs from your cyberdeck. (On by default)
+  The original has no way to remove a program, except Tar Pit erasing it. Now, outside the Matrix, the deck screen's Storage, Erase
+  goes on past your data files to your programs, each with its level and size. The answer starts on No; Yes deletes the program
+  and frees its storage. You can buy it again later from level 1.
+
 - Cabs are free on courier and bodyguard runs.
   Only to the run's next stop. A typical run for Julius Strouther or Mortimer Reed pays about 190 nuyen and its cabs
   cost about 86 with the way back, which still costs.
