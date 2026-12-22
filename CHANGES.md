@@ -40,6 +40,8 @@ See Defragged's own release notes for full details. In short, as Defragged descr
 - Garbled HUD bars after a magician ran low on stun.
 - Tar Pit could fire the moment you entered the Matrix after a shop or certain conversations.
 - Lone Star: heat made "answer all their questions convincingly" easier instead of harder.
+- Leaving the Start menu in a fight moved your target off the last foe the game tracks, to the first one on screen.
+- The karma screen let Pistols, SMGs or Shotguns go to 13 when bought from 0 with Firearms at 12. (Off by default)
 - Lone Star's permit and ID checks never failed: the roll against Joshua's Charisma read the next attribute with it.
   Now the roll is against Charisma, so with a low one expect to be arrested more often.
 - Thon could get stuck after casting nine times (spell drain), and killing him with stun damage
@@ -491,6 +493,12 @@ THE MATRIX
   Every 8 maglocked doors, locked safes or strongboxes opened with an Electronics roll, each runner gets 1 karma (adjustable, 2 to 15).
   Passkeys that open a door outright, grenades and Security Terminals don't count. The count is saved; old saves load.
 
+- Skills by class.
+  Each class has its own skills: a Samurai's are Firearms, SMGs, Shotguns, Melee and Throwing; a Decker's Computer and
+  Electronics; a Shaman's or Mage's Sorcery. Pistols, Biotech, Reputation and Negotiation belong to everyone. A skill
+  outside the class stops at 8, not 12, and costs half as much karma again (both adjustable). Skills already higher are
+  kept. Hired runners follow their own class.
+
 - Shorter building alarms.
   A building's alarm sounds for 25 seconds, not 40, while the lifts and the way out are shut and guards come instead of the
   usual encounters. Being caught again starts it over, as before. Adjustable from 10 to 35 seconds (at 60 frames a second).
@@ -564,6 +572,13 @@ THE MATRIX
   Clips past 20 are lost, as with any clip you pick up; with 20 already, the box waits.
 
 The numbers in these job and street options (pay, chances, how often, how many) can be changed in the patcher; those given are its defaults.
+
+- Security Terminals count the floor's safes. (On by default)
+  A line such as "Safes: 8, opened 3." Safes close again after a lift ride, as they always have.
+
+- Quick spell switch. (On by default)
+  With a spell in hand, hold B and press C to take up the next spell in your book, at its full force. C alone still
+  changes the leader.
 
 - Skip the SEGA and FASA screens. (On by default)
   The game starts at the title.
