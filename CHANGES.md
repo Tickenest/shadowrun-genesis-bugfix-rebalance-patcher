@@ -40,6 +40,8 @@ See Defragged's own release notes for full details. In short, as Defragged descr
 - Garbled HUD bars after a magician ran low on stun.
 - Tar Pit could fire the moment you entered the Matrix after a shop or certain conversations.
 - Lone Star: heat made "answer all their questions convincingly" easier instead of harder.
+- Lone Star's permit and ID checks never failed: the roll against Joshua's Charisma read the next attribute with it.
+  Now the roll is against Charisma, so with a low one expect to be arrested more often.
 - Thon could get stuck after casting nine times (spell drain), and killing him with stun damage
   could stall the finale.
 - Rockskin and the Protection Talisman reduced the damage you dealt instead of the damage you took.
@@ -190,7 +192,8 @@ ITEMS, MONEY AND SHOPS
 
 - Discarded armour could stay worn.
   A runner's first armour carries no worn mark, so discarding it or giving it away left them wearing it, carried by no one.
-  Now armour comes off when it leaves, unless the runner keeps a spare of the same kind.
+  And selling a spare of the kind worn took off the one being worn. Now armour comes off when it leaves, and only then,
+  unless the runner keeps a spare of the same kind.
 
 - Equipping new armour took a second press, and the runner was left with none in between.
   With armour on, Equip on another armour only took off the one worn; the old armour also kept its worn mark.
@@ -299,7 +302,7 @@ STORY, NOTEBOOK AND SAVES
 
 - A new game started after pressing Reset, or after finishing the game, inherited the last
   game's state: Lone Star's and Renraku's interest in you, a previous bodyguard client following
-  Joshua, and Spirit Eyes' quest. Only switching the console off and on cleared them.
+  Joshua, Spirit Eyes' quest, and the count towards Electronics karma. Only switching the console off and on cleared them.
 
 - A damaged Game 2 save was "repaired" from Game 1's copy.
   The game keeps two copies of each save. When Game 2's first copy was bad, the repair code used
@@ -405,13 +408,13 @@ THE MATRIX
   A node's security takes dice away from every program that rolls them, except Medic: one at
   security 2, two at 3, three at 4. A starting deck has few dice to lose, so its programs fail
   more often in such nodes. Now they lose none, one and one. The rating bars and the deck screen's
-  dice bar count it the same way; the node's own menu is unchanged.
+  dice bar count it the same way, and so do the node's own tries (such as Transfer Data).
 
 - High-security nodes: choose what each colour costs. (Instead of the one above)
   The same dice taken away, set by the node's colour: blue nodes take none in any case; green,
   orange and red take 1, 2 and 3 in the original. You choose each (green 0-1, orange 0-2, red
   0-3), each on its own. As given, green nodes take none and orange and red keep the original's. The
-  rating bars and the dice bar count it the same way; the node's own menu is unchanged.
+  rating bars and the dice bar count it the same way, and so do the node's own tries (such as Transfer Data).
 
 - Smoke lets you slip out of a fight.
   Smoke makes everything harder for both sides, which is rarely worth a turn. Now, while it's running,
@@ -475,7 +478,8 @@ THE MATRIX
 - Maglock Passkeys stop at level 3.
   One level 5 passkey, 20,000 nuyen, opens every maglocked door in the original. Now no key counts as more than level 3, which still opens about three
   quarters of the corporations' doors. On a better lock its level comes off the door's when you use Electronics. Hobbs and Max
-  sell level 2 and 3 keys in place of their level 4 and 5 ones. Level 2 now costs 20,000 to 25,000 nuyen and level 3 25,000 to 37,500, before any discount.
+  sell level 2 and 3 keys in place of their higher ones (Hobbs' 5, Max's 4 and 5). Level 2 now costs 20,000 to 25,000 nuyen and level 3 25,000 to 37,500, before any discount.
+  Keys don't help with locked strongboxes.
 
 - Better things in corporate safes.
   A safe held at most 250 nuyen, or clips, a medkit, patches or grenades. Now some hold 300 to 1,000 nuyen: the most at Fuchi, which rarely
@@ -483,7 +487,7 @@ THE MATRIX
   Protection Talisman or Combat Sense Spell Lock (the Talisman does nothing at level 1 without the Talisman change above). At Renraku you may find a datafile that goes onto
   your cyberdeck, for Roscoe to buy at 1,000 to 1,500 nuyen; with no deck or no room on it you get 300 nuyen. The patcher sets the least it sells for.
 
-- Karma for Electronics work.
+- Karma for Electronics work. (On by default)
   Every 8 maglocked doors, locked safes or strongboxes opened with an Electronics roll, each runner gets 1 karma (adjustable, 2 to 15).
   Passkeys that open a door outright, grenades and Security Terminals don't count. The count is saved; old saves load.
 
@@ -555,7 +559,8 @@ THE MATRIX
   on to try again. A try with no successes jams it for good. Inside: double the nuyen, or clips, medkits, grenades,
   patches, a Predator, an Electronic Kit, an AK-97 or an HK227-S; in the Hell Hounds' building trauma patches, grenades,
   an AK-97, a Roomsweeper, an Allegiance, a level 1 Power Focus or a Fetish. The message says what you found ("You open the strongbox: AK-97 SMG.");
-  with the leader's hands full it stays open, the same find waiting while you're still in the building.
+  the find goes to the first runner with a free slot; with everyone's hands full it stays open, the same find waiting while
+  you're still in the building. Passkeys don't help: a strongbox isn't a maglock.
   Clips past 20 are lost, as with any clip you pick up; with 20 already, the box waits.
 
 The numbers in these job and street options (pay, chances, how often, how many) can be changed in the patcher; those given are its defaults.
