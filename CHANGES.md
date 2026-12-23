@@ -562,11 +562,11 @@ THE MATRIX
   The first treasure you pick up in an abandoned building after each job gives every runner 1 karma too.
 
 - Locked strongboxes.
-  About one treasure in three (35 in 100) is a locked strongbox. It looks like an ordinary find, but stepping onto it makes your best
+  About one treasure in three (35 in 100) is a locked strongbox, drawn as a small corporate safe. Stepping onto it makes your best
   Electronics try its lock, as at a locked door (a kit helps). It needs 2 successes, kept between tries: step off and back
   on to try again. A try with no successes jams it for good. Inside: double the nuyen, or clips, medkits, grenades,
   patches, a Predator, an Electronic Kit, an AK-97 or an HK227-S; in the Hell Hounds' building trauma patches, grenades,
-  an AK-97, a Roomsweeper, an Allegiance, a level 1 Power Focus or a Fetish. The message says what you found ("You open the strongbox: AK-97 SMG.");
+  an AK-97, a Roomsweeper, an Allegiance, a level 1 Power Focus or a Fetish. The message says what you found ("Electronics opens the strongbox: AK-97 SMG.");
   the find goes to the first runner with a free slot; with everyone's hands full it stays open, the same find waiting while
   you're still in the building. Passkeys don't help: a strongbox isn't a maglock.
   Clips past 20 are lost, as with any clip you pick up; with 20 already, the box waits.
