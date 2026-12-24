@@ -14,7 +14,7 @@ The list has five parts:
   2. Defragged's balance changes (optional)
   3. New bug fixes (not in Defragged)
   4. Restorations: things the code meant to do but never did (off by default, but for the greetings)
-  5. New balance changes (off by default) and a faster start (on by default)
+  5. New balance changes (off by default unless marked) and a faster start (on by default)
 
 Credits: the annotated disassembly and call-tree by rudosteiner
 (https://rudosteiner.neocities.org/sr-tree.html), and Shadowrun Defragged by benfoxworthy
@@ -380,7 +380,7 @@ DECKING
 -----------------------------------------------------------------------------------------------
 
 Things the game's code clearly meant to do but never did. They change how the game plays, so
-they're choices rather than fixes.
+they're choices rather than fixes. In the patcher they're under "Game balance", and the greetings under "Story and saves".
 
 - Corp scientists' floor hint: a persuaded scientist names the floor of the package you're after.
   The routine exists but is never called.
@@ -396,12 +396,12 @@ they're choices rather than fixes.
 
 
 -----------------------------------------------------------------------------------------------
-5. New balance changes (off by default) and a faster start (on by default)
+5. New balance changes (off by default unless marked) and a faster start (on by default)
 -----------------------------------------------------------------------------------------------
 
 THE MATRIX
 
-- Medic heals as well however badly you're hurt.
+- Medic heals as well however badly you're hurt. (On by default)
   The original Medic needs a 4 or better on each die while your Persona is nearly whole, a 5 once
   it's damaged and a 6 when it's badly damaged, so it heals least when you need it most. Now it
   always needs a 4.
@@ -412,7 +412,7 @@ THE MATRIX
   more often in such nodes. Now they lose none, one and one. The rating bars and the deck screen's
   dice bar count it the same way, and so do the node's own tries (such as Transfer Data).
 
-- High-security nodes: choose what each colour costs. (Instead of the one above)
+- High-security nodes: choose what each colour costs. (On by default; instead of the one above)
   The same dice taken away, set by the node's colour: blue nodes take none in any case; green,
   orange and red take 1, 2 and 3 in the original. You choose each (green 0-1, orange 0-2, red
   0-3), each on its own. As given, green nodes take none and orange and red keep the original's. The
@@ -423,14 +423,14 @@ THE MATRIX
   Sleaze and Deception work in the middle of a fight, and Smoke doesn't make them harder. Deception still
   does nothing against Barrier and Black IC. It needs the Smoke fix in part 3.
 
-- A, B and C matter more in the Matrix.
+- A, B and C matter more in the Matrix. (On by default)
   The button you run a program with splits your dice between attack (A), both (B) and defence (C) until
   the next program or node. Limits on those dice left A seldom better than B. Now Attack with A has no limit,
   but while you're on A your deck's Hardening takes nothing off a hit. C's defence has no limit either.
   B is unchanged. A deck with no Hardening, like the first one, gives up nothing extra on A.
   On A, Attack's rating bar beside its slot shows the extra dice too (until 2026-12-21 it didn't).
 
-- More karma in the Matrix.
+- More karma in the Matrix. (On by default: 6 destroyed, 8 got past)
   The original gives a karma point for every 8 IC destroyed, and nothing for getting past IC with Deception,
   Sleaze or Relocate. Two separate rates: a point for every 6, 4, 3 or 2 destroyed, and for every 16, 8, 6,
   4, 3 or 2 got past (each IC once a run; destroying it later
@@ -452,7 +452,7 @@ THE MATRIX
   Your skill gives your programs bonus dice, but never more than the program's level. Now the limit is the program's level or your
   Computer skill, whichever is higher. It helps when your skill is above your programs' levels.
 
-- Good Masking can save a program from Tar.
+- Good Masking can save a program from Tar. (On by default)
   Tar Paper and Tar Pit take any Attack, Slow, Degrade, Rebound, Sleaze, Deception or Analyze that fails in
   their node, however good your deck. Now Tar must
   first roll its rating against your Masking. Against rating 5, with no alert, you keep the program 40% of the time at Masking 6
@@ -470,7 +470,7 @@ THE MATRIX
 - More beginner Matrix work from Mortimer Reed.
   One in 8 of his offers is a simple Matrix run. Now 2 in 8 are: the second, from 425 nuyen and 2 karma, takes the place of his ghoul bounty.
 
-- Johnsons want the file you were sent for.
+- Johnsons want the file you were sent for. (On by default)
   On a Matrix job to bring back a file you could delete it as soon as you had it and still be paid. Now it must still be on your
   deck when you see the Johnson. Without it the job isn't paid, but that visit opens it again, with its passcode: fetch another copy, or give it up. The Johnson won't say why.
 
