@@ -503,6 +503,11 @@ THE MATRIX
   A building's alarm sounds for 25 seconds, not 40, while the lifts and the way out are shut and guards come instead of the
   usual encounters. Being caught again starts it over, as before. Adjustable from 10 to 35 seconds (at 60 frames a second).
 
+- Alarm countdown beeps.
+  In a building's alarm's last 10 seconds the klaxon stops and a short beep sounds once a second instead, so you can hear the
+  alarm running out; the alarm itself is unchanged. Caught again during the beeps, the alarm starts over and the klaxon comes back
+  (unless the alarm is set no longer than the countdown: then it is all beeps). Adjustable: 3, 5, 10, 15 or 20 seconds.
+
 - Search the database from a building's terminals.
   The single terminals in corporate buildings offer Database beside Cyberspace: your best Computer against 5, 2 or more
   successes name the package's floor, 1 finds nothing, none sets off the alarm. In the original only a random encounter's terminal did.
