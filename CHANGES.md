@@ -194,7 +194,7 @@ ITEMS, MONEY AND SHOPS
   free help away.
 
 - Discarded armour could stay worn.
-  A runner's first armour carries no worn mark, so discarding it or giving it away left them wearing it, though they no longer carried it.
+  Some runners' first armour (Winston's, for one) carries no worn mark, so discarding it or giving it away left them wearing it, though they no longer carried it.
   And selling a spare of the kind worn took off the one being worn. Now armour comes off when it leaves, and only then,
   unless the runner keeps a spare of the same kind.
 
@@ -207,8 +207,14 @@ ITEMS, MONEY AND SHOPS
   for any reason (using up your last medkit, blasting a door with a grenade, the next sale) then
   unequipped your gun and lost its loaded rounds.
 
+- What you did next changed the spell already in flight.
+  A spell's damage came from the spell, force and roll its caster had when it landed, not when it was cast. Changing spells gave
+  it the new spell's damage; changing to one that does no damage, such as Rockskin, usually killed whoever it hit. Casting again
+  or firing a gun while Sleep or Mana Storm was passing through a group gave the rest the new roll. Now a spell lands as you
+  cast it.
+
 - Being paid by Mr. Johnson switched you to another runner.
-  With a hired runner in the party, control passed to the next runner each time. Now it only does
+  With a hired runner in the party, control usually passed to the next runner. Now it only does
   when the runner you control was hired for that one run and leaves.
 
 - Safes gave "you find nothing" when the leader's inventory was full.
@@ -232,7 +238,7 @@ ITEMS, MONEY AND SHOPS
   The weapon shop kept your choice of gun after you sold it, took the money and "fitted" the
   accessory to an empty slot.
 
-- Kipp's level-6 programs could overfill your deck, and Kipp and Wilma refused sales that fit.
+- Kipp's level-6 programs could overfill your deck, and Wilma refused sales that fit.
   Kipp checked the storage for level 4 when selling level 6, and neither seller counted the copy
   you were replacing.
 
@@ -547,7 +553,7 @@ CORPORATE BUILDINGS
   your cyberdeck, for Roscoe to buy at 1,000 to 1,500 nuyen; with no deck or no room on it you get 300 nuyen. The patcher sets the least it sells for. Level 1 foci, talismans and spell locks, wherever you got them, sell for half the usual.
 
 - Emptying a floor's safes makes the rest emptier.
-  Each safe opened on a floor should make the next there likelier to be empty, but the game looked only at the ground floor's count. Now each floor counts its own.
+  Each safe opened on a floor should make the next there likelier to be empty, but the game looked only at the ground floor's count: safes opened there spoiled your luck on every floor, those upstairs never did. Now each floor counts its own.
 
 - Security Terminals count the floor's safes. (On by default)
   A line such as "Safes: 8, opened 3." Safes close again after a lift ride, as they always have.
