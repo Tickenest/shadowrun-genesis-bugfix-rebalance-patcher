@@ -3,15 +3,14 @@ Shadowrun (Sega Genesis): every change, with explanations
 
 This lists the bug fixes and optional changes in the Shadowrun (Genesis, USA) patcher, which is in beta. They're built on the
 game's disassembly. Every one is a separate switch that can be turned on or off, and with all of
-them off the ROM is byte-for-byte the original. Each one, unless marked
-"not yet tested", was tested in an emulator against a build without it, usually by setting up the
+them off the ROM is byte-for-byte the original. Nearly all were tested in an emulator against a build without it, usually by setting up the
 situation directly in memory; a few rare cases haven't been seen in real play yet. None has been
 tested on a real console.
 
 The list has five parts:
 
   1. Bugs fixed by Shadowrun Defragged (ported here, with credit)
-  2. Defragged's balance changes (optional)
+  2. Defragged's balance changes (optional; on by default)
   3. New bug fixes (not in Defragged)
   4. Restorations: things the code meant to do but never did (off by default, but for the greetings)
   5. New balance changes (off by default unless marked) and a faster start (on by default)
@@ -37,19 +36,16 @@ See Defragged's own release notes for full details. In short, as Defragged descr
   outright, because the defence roll was read with a stale value.
 - Spell Foci, Power Foci and Fetishes did nothing in the 8th (bottom-right) inventory slot.
 - The Magic screen's dice for second-row spells used the wrong spell's Spell Focus.
-- Garbled HUD bars after a magician ran low on stun.
+- A garbled party panel after a magician ran low on stun. (We haven't seen it ourselves.)
 - Tar Pit could fire the moment you entered the Matrix after a shop or certain conversations.
 - Lone Star: heat made "answer all their questions convincingly" easier instead of harder.
-- Leaving the Start menu in a fight moved your target off the last foe the game tracks, to the first one on screen.
-- The karma screen let Pistols, SMGs or Shotguns go to 13 when bought from 0 with Firearms at 12. (Off by default)
-- Lone Star's permit and ID checks never failed: the roll against Joshua's Charisma read the next attribute with it.
-  Now the roll is against Charisma, so with a low one expect to be arrested more often.
 - Thon could get stuck after casting nine times (spell drain), and killing him with stun damage
   could stall the finale.
-- Rockskin and the Protection Talisman reduced the damage you dealt instead of the damage you took.
+- Rockskin and the Protection Talisman reduced the damage of your spells and blows instead of the damage you took.
 - A stray "1" on the Attributes screen when switching runners with an attribute of 10+.
 - A garbled Contacts screen if you met a gang leader before having any contact.
-- Crashing a CPU kept maglocks open for the rest of the game, not just in that building.
+- Crashing a CPU kept maglocks open for the rest of the game, not just in that building. Now they're set again whenever you go into
+  a building, so crash it from a terminal inside.
 - Running from Lone Star was harder in a Lined Duster or Light Combat Armour, instead of Light or
   Heavy Combat Armour.
 - Agira's notebook entry said Power Focus 3; she sells rank 4.
@@ -57,7 +53,7 @@ See Defragged's own release notes for full details. In short, as Defragged descr
 - "Hack the management database" in corp runs used Joshua's Computer skill, not the party's best.
 - Defence and dice bars above 22 drew garbage graphics.
 - Muscle Replacement never raised Quickness in play (only on the character sheet).
-- Spells leaked graphics slots until, eventually, no spell or gun worked until the map changed.
+- Spells leaked graphics slots until, eventually, no spell or grenade worked and no new enemies appeared until the map changed.
   (Amended here: in Defragged's version a Confusion or Stink could, in a rare overlap with another
   area spell, stall for good with its penalty stuck on its targets; this version passes them on
   as the original game did.)
@@ -78,7 +74,7 @@ switched off: in our testing the game already turns such a shot into a miss earl
 
 
 -----------------------------------------------------------------------------------------------
-2. Defragged's balance changes (optional; on in Defragged's full edition)
+2. Defragged's balance changes (optional; on by default)
 -----------------------------------------------------------------------------------------------
 
 - Thon's spell and Hell Hound breath at force 5 instead of 6: one die fewer, and easier to resist.
@@ -110,7 +106,7 @@ COMBAT AND MAGIC
   melee and spells.
 
 - With a magician in the party, every spell on your runners was resisted with Body.
-  Sleep, Stink, Mana Zap, Mana Blast and Mana Storm should be resisted with Willpower. Working out
+  Sleep, Stink, Confusion, Mana Zap, Mana Blast and Mana Storm should be resisted with Willpower. Working out
   the party's magical defence overwrote which spell it was, so with a magician along everything
   was resisted with Body. Without one, the right attribute was used.
 
@@ -118,7 +114,7 @@ COMBAT AND MAGIC
   The spell's strength was stored in whichever spell book was opened last, while the game reads it
   from the caster's book. So they worked only if the caster's own book was the last one opened.
   After another magician's book, or before any book had been opened since the console was
-  switched on or reset (loading a game doesn't open one), the target's penalty was 0. Now
+  switched on or reset (loading a game doesn't open one), the target's penalty was 0 or left over from an earlier cast. Now
   the strength always goes into the caster's book. (How big the penalty is depends on the roll;
   in one forced test with 8 successes, Stink added +4-5 to the victims' target numbers and
   Confusion +2-4.)
@@ -151,15 +147,20 @@ COMBAT AND MAGIC
 
 - A hired runner given the Electronic Kit or Enchanted Dagger to hold fired it like a gun (endless shots, or every clip wasted); now it puts it away and fights bare-handed.
 
-- A hired runner kept aiming at a foe already removed, downed or dying from a spell until the foe list caught up (up to a second); now it picks a live one.
+- A hired runner kept aiming at a foe already removed or downed until the foe list caught up (up to a second), or at one dying from a spell until it had finished dying; now it picks a live one.
+
+- An earlier version of the fix above, which doesn't skip a foe dying from a spell. (Off by default)
+  Kept so that the patcher can recognise it and take it out. Only one of the two can be on.
 
 - A hired magician whose gun was empty with no clips picked a spell and dropped it for its fists
   at once: it never cast.
 
-- A hired runner holding grenades threw one, then dropped the rest for its fists.
+- A hired runner holding grenades, with an empty gun and no clips, threw one, then dropped the rest for its fists.
 
 - The leader kept a target after it was gone (left the screen, or a map change): A could then aim
   at whatever spawned into its place, off the screen, and start a fight.
+
+- Leaving the Start menu in a fight moved your target off the last foe the game tracks, to the first one on screen.
 
 - Every bare-handed blow that did damage counted as a kill towards karma.
   Each blow that hurt a foe counted, down or not, so one ordinary foe counted four to six times. Now each
@@ -182,7 +183,7 @@ ITEMS, MONEY AND SHOPS
 
 - Hiring a runner undid the rest of the party's progress.
   When you hired someone, the game reloaded Joshua and your other runner from their last
-  snapshot (taken only when saving, dismissing someone or getting paid). Damage, karma spent and
+  snapshot (taken when you enter or leave a place, save, dismiss someone or get paid). Damage, karma spent and
   items gained since then were undone, and used medkits came back. It could also put the
   "hired for good / one run only" mark on the wrong runner.
 
@@ -193,7 +194,7 @@ ITEMS, MONEY AND SHOPS
   free help away.
 
 - Discarded armour could stay worn.
-  A runner's first armour carries no worn mark, so discarding it or giving it away left them wearing it, carried by no one.
+  A runner's first armour carries no worn mark, so discarding it or giving it away left them wearing it, though they no longer carried it.
   And selling a spare of the kind worn took off the one being worn. Now armour comes off when it leaves, and only then,
   unless the runner keeps a spare of the same kind.
 
@@ -201,7 +202,7 @@ ITEMS, MONEY AND SHOPS
   With armour on, Equip on another armour only took off the one worn; the old armour also kept its worn mark.
   Now different armour goes on in one press. Equip on the armour already worn, or a spare of the same kind, still takes it off.
 
-- Answering "No" to Discard, or selling your equipped item, could later cost you your gun.
+- Answering "No" to discarding your equipped item, or selling it, could later cost you your gun.
   Both set an "equipped item removed" flag that wasn't cleared afterwards. The next item removed
   for any reason (using up your last medkit, blasting a door with a grenade, the next sale) then
   unequipped your gun and lost its loaded rounds.
@@ -216,8 +217,8 @@ ITEMS, MONEY AND SHOPS
 
 - Safes said "you find nothing" when no one could carry the find.
   With every runner's inventory full (or clips that would take the leader past 20 spare), the find was lost without a word, and
-  the safe still made the floor's next safes more likely to be empty. Now the message names the
-  find and says no one has room, and that safe doesn't count against the floor. The find is
+  a safe on the ground floor still made the next ones more likely to be empty. Now the message names the
+  find and says no one has room, and that safe doesn't count against you. The find is
   still lost; after a lift ride the safe holds a new roll.
 
 - Loot next to an item you couldn't take couldn't be picked up.
@@ -250,10 +251,10 @@ ITEMS, MONEY AND SHOPS
   locked door with a frag also left the count one too high (with the last frag in hand: its "01"
   beside the fist). Now each redraws the count, as the game does elsewhere.
 
-- Hitting a Hell Hound with a spell while it was biting could leave no spells or guns working.
+- Hitting a Hell Hound with a spell while it was biting could leave no spells or grenades working.
   The hound's bite and a spell on the hound kept their pictures in the same place, so a spell at
-  a biting hound (or a hound biting under a spell) lost one of the 18 graphics slots spells and
-  shots use, until the map changed. Run out of them and nothing fires. Now the spell's picture
+  a biting hound (or a hound biting under a spell) lost one of the 18 graphics slots that spells,
+  grenades, bites and enemies share, until the map changed. Run out of them and no spell or grenade works. Now the spell's picture
   replaces the bite's (the bite's damage still lands) and no slot is lost.
 
 - A dead enemy that had gone off the screen was "removed" again every frame, each time giving
@@ -270,7 +271,7 @@ ITEMS, MONEY AND SHOPS
 
 - Someone escorting the party (a bodyguard run's client, for example) left a stale record behind
   after a map change. When the run ended, the game took that stale record away again and gave
-  back its graphics slot, which by then could belong to an enemy, a spell or a shot, so two
+  back its graphics slot, which by then could belong to an enemy, a spell or a grenade, so two
   things could end up drawing in one slot. Now a stale record only has its mark cleared, and
   live ones are taken away as before.
 
@@ -310,6 +311,10 @@ STORY, NOTEBOOK AND SAVES
   The game keeps two copies of each save. When Game 2's first copy was bad, the repair code used
   Game 1's addresses, which could overwrite Game 1. Now Game 2 repairs from its own good copy.
 
+- Lone Star's permit and ID checks hardly ever failed: the roll against Joshua's Charisma read the next attribute with it.
+  Now the roll is against Charisma, so expect more arrests: with Charisma 3 the fine is accepted 4 times in 10 and an ID 4 times
+  in 20; with 6, 7 times in 10 and 7 in 20. Being short of the 500 nuyen fine gets you arrested, as before.
+
 - Lone Star's search skipped the runner after an empty party slot.
 
 - The last grenade of a kind was thrown as the wrong kind.
@@ -323,13 +328,15 @@ STORY, NOTEBOOK AND SAVES
 
 - After looking at a shop's gun page, selling an item could pay another page's price.
 
+- The karma screen let Pistols, SMGs or Shotguns go to 13 when bought from 0 with Firearms at 12. (Off by default)
+
 DECKING
 
 - A failing Rebound still bounced the IC's attack back at it.
   When the IC hit harder than Rebound could take, the program should break without bouncing
   anything. Its reload overwrote the "failed" result, so the game treated it as a draw.
 
-- Opening the deck screen from a computer node halved your dice there.
+- Opening the deck screen from a computer node cut your dice there.
   A node's attempts get two thirds of your pool. Visiting the deck screen from the node put back
   the half-pool setting, so every attempt afterwards rolled with half.
 
@@ -360,7 +367,7 @@ DECKING
   screen.
 
 - Erasing Smoke from memory while it ran left its effect on.
-  Its countdown stopped but not its effect, so every roll stayed harder for both sides. Mirrors was already right.
+  Its countdown stopped but not its effect, so nearly every roll stayed harder for both sides. Mirrors was already right.
 
 - One destroyed IC could count twice towards karma.
   If Attack and Rebound hit it almost together, the second hit counted the kill again. An Attack landing
@@ -428,7 +435,7 @@ THE MATRIX
   the next program or node. Limits on those dice left A seldom better than B. Now Attack with A has no limit,
   but while you're on A your deck's Hardening takes nothing off a hit. C's defence has no limit either.
   B is unchanged. A deck with no Hardening, like the first one, gives up nothing extra on A.
-  On A, Attack's rating bar beside its slot shows the extra dice too (until 2026-12-21 it didn't).
+  On A, Attack's rating bar beside its slot shows the extra dice too.
 
 - More karma in the Matrix. (On by default: 6 destroyed, 8 got past)
   The original gives a karma point for every 8 IC destroyed, and nothing for getting past IC with Deception,
@@ -446,6 +453,8 @@ THE MATRIX
 - A Decker starts with a better cyberdeck.
   Every class finds the same deck among Michael's belongings, so a starting Decker is little better in the Matrix than a Samurai.
   Now a Decker's has Attack 4, Deception 4, 70 Mp of memory and 150 of storage, for 3, 2, 30 and 100. Only for a new game.
+  With Attack at 5 in the patcher, both programs load together only with more memory: 90 Mp is enough.
+  With Deck Storage upgrades reworked (part 2), its extra 50 Mp of storage counts as the first upgrade: the next costs 350 nuyen.
   The patcher sets the programs' levels and the memory.
 
 - Computer skill counts for more in the Matrix.
@@ -461,11 +470,7 @@ THE MATRIX
 - Delete programs from your cyberdeck. (On by default)
   The original has no way to remove a program, except Tar Pit erasing it. Now, outside the Matrix, the deck screen's Storage, Erase
   goes on past your data files to your programs, each with its level and size. The answer starts on No; Yes deletes the program
-  and frees its storage. You can buy it again later from level 1.
-
-- Cabs are free on courier and bodyguard runs.
-  Only to the run's next stop. A typical run for Julius Strouther or Mortimer Reed pays about 190 nuyen and its cabs
-  cost about 86 with the way back, which still costs.
+  and frees its storage. Shops sell most programs again from level 1; Rebound and Degrade come only from Wilma Temmenhoff (level 3) and Kipp David (level 6).
 
 - More beginner Matrix work from Mortimer Reed.
   One in 8 of his offers is a simple Matrix run. Now 2 in 8 are: the second, from 425 nuyen and 2 karma, takes the place of his ghoul bounty.
@@ -474,70 +479,21 @@ THE MATRIX
   On a Matrix job to bring back a file you could delete it as soon as you had it and still be paid. Now it must still be on your
   deck when you see the Johnson. Without it the job isn't paid, but that visit opens it again, with its passcode: fetch another copy, or give it up. The Johnson won't say why.
 
-- Electronics can spot corporate traps.
-  Hidden cameras, floor sensors and laser fields test your party's average Quickness. Now your party's best Electronics is used instead when it's higher.
+THE STREETS AND STREET JOBS
 
-- Maglock Passkeys stop at level 3.
-  One level 5 passkey, 20,000 nuyen, opens every maglocked door in the original. Now no key counts as more than level 3, which still opens about three
-  quarters of the corporations' doors. On a better lock its level comes off the door's when you use Electronics. Hobbs and Max
-  sell level 2 and 3 keys in place of their higher ones (Hobbs' 5, Max's 4 and 5). Level 2 now costs 20,000 to 25,000 nuyen and level 3 25,000 to 37,500, before any discount.
-  Keys don't help with locked strongboxes.
-
-- Better things in corporate safes.
-  A safe held at most 250 nuyen, or clips, a medkit, patches or grenades. Now some hold 300 to 1,000 nuyen: the most at Fuchi, which rarely
-  has a level 2 passkey or an Electronics Kit too. Ares has guns and grenades, Lone Star clips and medical supplies. Mitsuhama has Fetishes, Spell Foci no shop sells and, rarely, a level 1 Power Focus,
-  Protection Talisman or Combat Sense Spell Lock (the Talisman does nothing at level 1 without the Talisman change above). At Renraku you may find a datafile that goes onto
-  your cyberdeck, for Roscoe to buy at 1,000 to 1,500 nuyen; with no deck or no room on it you get 300 nuyen. The patcher sets the least it sells for.
-
-- Karma for Electronics work. (On by default)
-  Every 8 maglocked doors, locked safes or strongboxes opened with an Electronics roll, each runner gets 1 karma (adjustable, 2 to 15).
-  Passkeys that open a door outright, grenades and Security Terminals don't count. The count is saved; old saves load.
-
-- Skills by class.
-  Each class has its own skills: a Samurai's are Firearms, SMGs, Shotguns, Melee and Throwing; a Decker's Computer and
-  Electronics; a Shaman's or Mage's Sorcery. Pistols, Biotech, Reputation and Negotiation belong to everyone. A skill
-  outside the class stops at 8, not 12, and costs half as much karma again (both adjustable). Skills already higher are
-  kept. Hired runners follow their own class.
-
-- Shorter building alarms.
-  A building's alarm sounds for 25 seconds, not 40, while the lifts and the way out are shut and guards come instead of the
-  usual encounters. Being caught again starts it over, as before. Adjustable from 10 to 35 seconds (at 60 frames a second).
-
-- Alarm countdown beeps.
-  In a building's alarm's last 10 seconds the klaxon stops and a short beep sounds once a second instead, so you can hear the
-  alarm running out; the alarm itself is unchanged. Caught again during the beeps, the alarm starts over and the klaxon comes back
-  (unless the alarm is set no longer than the countdown: then it is all beeps). Adjustable: 3, 5, 10, 15 or 20 seconds.
-
-- Search the database from a building's terminals.
-  The single terminals in corporate buildings offer Database beside Cyberspace: your best Computer against 5, 2 or more
-  successes name the package's floor, 1 finds nothing, none sets off the alarm. In the original only a random encounter's terminal did.
-
-- Corporate safes are locked.
-  Open one with Electronics, much like a maglocked door (but no passkey or grenade opens it), or do well at a floor's Security Terminal and all that floor's
-  safes unlock until you leave the building. Ares's second floor and Renraku's first have no terminal. Turning the maglocks off through the Matrix unlocks them too. A job's package is never in a locked safe (once taken, that safe locks like the rest after a lift ride), and the story's safes are never locked (once opened, after a lift ride one is an ordinary locked safe; the original gave a job's package again). The patcher sets the lock's level.
-
-- Break into corporate buildings without a job.
-  With no job in hand (or only a ghoul bounty), a corporation's door, or Lone Star's, offers to break in. Inside it's as on a job, with
-  no package and no pay. Lone Star's heat rises as you break in: 1 for a corporation, 3 for Lone Star's offices (the patcher sets both).
-
-- A way out of Mitsuhama's back lift.
-  The only way out of its floors was a level 4 door. Now the door by the lift on the third and fourth floors is level 3, so a level 3 passkey always gets you out, and in to those rooms' safes.
-
-- Emptying a floor's safes makes the rest emptier.
-  Each safe opened on a floor should make the next there likelier to be empty, but the game looked only at the ground floor's count. Now each floor counts its own.
-
-- The Electronics Kit helps a little less.
-  With a kit each die on a maglock needs 4 or better, not 3. You still roll 2 more dice. The patcher sets both.
-
-- More karma for Reed's and Strouther's street jobs.
-  Mortimer Reed's and Julius Strouther's escort and courier runs give 2 karma, not 1. Their gang fights give 3 karma and pay from 300 nuyen;
-  they gave 2 and paid from 160 (Strouther) or 190 (Reed).
+- Cabs are free on courier and bodyguard runs.
+  Only to the run's next stop. A typical run for Julius Strouther or Mortimer Reed pays about 190 nuyen and its cabs
+  cost about 86 with the way back, which still costs.
 
 - Better work from Gunderson.
   He offers two fights with the Halloweeners in place of one escort and one courier run. When he complains of vandals it's
   three thugs with only their fists, from 100 nuyen and 1 karma. Otherwise it's four, two of them with light pistols and vests, from 150 nuyen
   and 2 karma. The patcher sets their aim, or brings the original four, whose leader has an SMG and an armor jacket. The patcher offers one to four of the thugs with fists. Both his ghoul bounties start at 20 nuyen a ghoul; one started at 10. Negotiation
   still adds to each.
+
+- More karma for Reed's and Strouther's street jobs.
+  Mortimer Reed's and Julius Strouther's escort and courier runs give 2 karma, not 1. Their gang fights give 3 karma and pay from 300 nuyen;
+  they gave 2 and paid from 160 (Strouther) or 190 (Reed).
 
 - Gang fights pay for the gang you beat.
   In the original you can slip out of a gang fight and still be paid in full. Now beating part of the gang earns that share of the nuyen
@@ -578,8 +534,67 @@ THE MATRIX
 
 The numbers in these job and street options (pay, chances, how often, how many) can be changed in the patcher; those given are its defaults.
 
+CORPORATE BUILDINGS
+
+- Corporate safes are locked.
+  Open one with Electronics, much like a maglocked door (but no passkey or grenade opens it), or do well at a floor's Security Terminal and all that floor's
+  safes unlock until you leave the building. Ares's second floor and Renraku's first have no terminal. Turning the maglocks off through the Matrix unlocks them too. A job's package is never in a locked safe (once taken, that safe locks like the rest after a lift ride), and the story's safes are never locked (once opened, after a lift ride one is an ordinary locked safe; the original gave a job's package again). The patcher sets the lock's level.
+
+- Better things in corporate safes.
+  A safe held at most 250 nuyen, or clips, a medkit, patches or grenades. Now some hold 300 to 1,000 nuyen: the most at Fuchi, which rarely
+  has a level 2 passkey or an Electronics Kit too. Ares has guns and grenades, Lone Star clips and medical supplies. Mitsuhama has Fetishes, Spell Foci no shop sells and, rarely, a level 1 Power Focus,
+  Protection Talisman or Combat Sense Spell Lock (the Talisman does nothing at level 1 without the Talisman change above). At Renraku you may find a datafile that goes onto
+  your cyberdeck, for Roscoe to buy at 1,000 to 1,500 nuyen; with no deck or no room on it you get 300 nuyen. The patcher sets the least it sells for. Level 1 foci, talismans and spell locks, wherever you got them, sell for half the usual.
+
+- Emptying a floor's safes makes the rest emptier.
+  Each safe opened on a floor should make the next there likelier to be empty, but the game looked only at the ground floor's count. Now each floor counts its own.
+
 - Security Terminals count the floor's safes. (On by default)
   A line such as "Safes: 8, opened 3." Safes close again after a lift ride, as they always have.
+
+- Maglock Passkeys stop at level 3.
+  One level 5 passkey, 20,000 nuyen, opens every maglocked door in the original. Now no key counts as more than level 3, which still opens about three
+  quarters of the corporations' doors. On a better lock its level comes off the door's when you use Electronics. Hobbs and Max
+  sell level 2 and 3 keys in place of their higher ones (Hobbs' 5, Max's 4 and 5). Level 2 now costs 20,000 to 25,000 nuyen and level 3 25,000 to 37,500, before any discount.
+  Keys don't help with locked strongboxes.
+
+- The Electronics Kit helps a little less.
+  With a kit each die on a maglock needs 4 or better, not 3. You still roll 2 more dice. The patcher sets both.
+
+- Karma for Electronics work. (On by default)
+  Every 8 maglocked doors, locked safes or strongboxes opened with an Electronics roll, each runner gets 1 karma (adjustable, 2 to 15).
+  Passkeys that open a door outright, grenades and Security Terminals don't count. The count is saved; old saves load.
+
+- Electronics can spot corporate traps.
+  Hidden cameras, floor sensors and laser fields test your party's average Quickness. Now your party's best Electronics is used instead when it's higher.
+
+- A way out of Mitsuhama's back lift.
+  The only way out of its floors was a level 4 door. Now the door by the lift on the third and fourth floors is level 3, so a level 3 passkey always gets you out, and in to those rooms' safes.
+
+- Break into corporate buildings without a job.
+  With no job in hand (or only a ghoul bounty), a corporation's door, or Lone Star's, offers to break in. Inside it's as on a job, with
+  no package and no pay. Lone Star's heat rises as you break in: 1 for a corporation, 3 for Lone Star's offices (the patcher sets both).
+
+- Search the database from a building's terminals.
+  The single terminals in corporate buildings offer Database beside Cyberspace: your best Computer against 5, 2 or more
+  successes name the package's floor, 1 finds nothing, none sets off the alarm. In the original only a random encounter's terminal did.
+
+- Shorter building alarms.
+  A building's alarm sounds for 25 seconds, not 40, while the lifts and the way out are shut and guards come instead of the
+  usual encounters. Being caught again starts it over, as before. Adjustable from 10 to 35 seconds (at 60 frames a second).
+
+- Alarm countdown beeps.
+  In a building's alarm's last 10 seconds the klaxon stops and a short beep sounds once a second instead, so you can hear the
+  alarm running out; the alarm itself is unchanged. Caught again during the beeps, the alarm starts over and the klaxon comes back
+  (unless the alarm is set no longer than the countdown: then it is all beeps). Adjustable: 3, 5, 10, 15 or 20 seconds.
+
+THE REST
+
+- Skills by class.
+  Each class has its own skills: a Samurai's are Firearms, SMGs, Shotguns, Melee and Throwing; a Decker's Computer and
+  Electronics; a Shaman's or Mage's Sorcery. Pistols, Biotech, Reputation and Negotiation belong to everyone. A skill
+  outside the class stops at 8, not 12, and costs half as much karma again (both adjustable). Skills already higher are
+  kept. Hired runners follow their own class.
 
 - Quick spell switch. (On by default)
   With a spell in hand, hold B and press C to take up the next spell in your book, at its full force. C alone still
@@ -591,3 +606,8 @@ The numbers in these job and street options (pay, chances, how often, how many) 
 - Faster title screen. (On by default)
   The title appears in about 1 second instead of 4, and Start works at once. In the original a press isn't acted on for the first 7 seconds.
   The patcher can make Start wait up to 5 seconds.
+
+- Save-RAM switch for flash carts: see part 1. (Off by default)
+
+- Party invulnerable, from Defragged. (Off by default; for testing only)
+  Your runners take no damage, and casting doesn't tire them.

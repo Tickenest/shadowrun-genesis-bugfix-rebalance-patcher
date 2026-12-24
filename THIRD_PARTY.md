@@ -40,5 +40,6 @@ The disassembly itself isn't included in this repository.
 ## The game
 
 Shadowrun (Sega Genesis, 1994) was developed by BlueSky Software and published by Sega. No ROM is included. The patcher carries
-the original bytes at the places it changes (a few kilobytes), so that it can recognise its changes and take them out again.
+the original bytes at the places it changes (about 13 kilobytes in all, in pieces of at most 600 bytes), so that it can recognise its
+changes and take them out again.
 Those bytes remain their rights holders'.
