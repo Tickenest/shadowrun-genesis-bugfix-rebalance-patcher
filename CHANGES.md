@@ -145,6 +145,8 @@ COMBAT AND MAGIC
 
 - A magician runner holding a gun who backed off a spell too draining to cast lost the gun's rounds and wasted a clip reloading.
 
+- A magician runner you weren't controlling cast Heal Wounds at a badly hurt runner behind a wall, failed, and tried again every turn. Now they heal only someone they can see, or themselves, and otherwise fight on.
+
 - A magician runner putting a spell away for a gun took an empty slot before it instead, and fought bare-handed.
 
 - A hired runner given the Electronic Kit or Enchanted Dagger to hold fired it like a gun (endless shots, or every clip wasted); now it puts it away and fights bare-handed.
