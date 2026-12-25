@@ -145,6 +145,8 @@ COMBAT AND MAGIC
 
 - A magician runner holding a gun who backed off a spell too draining to cast lost the gun's rounds and wasted a clip reloading.
 
+- A magician runner putting a spell away for a gun took an empty slot before it instead, and fought bare-handed.
+
 - A hired runner given the Electronic Kit or Enchanted Dagger to hold fired it like a gun (endless shots, or every clip wasted); now it puts it away and fights bare-handed.
 
 - A hired runner kept aiming at a foe already removed or downed until the foe list caught up (up to a second), or at one dying from a spell until it had finished dying; now it picks a live one.
@@ -601,6 +603,11 @@ THE REST
   Electronics; a Shaman's or Mage's Sorcery. Pistols, Biotech, Reputation and Negotiation belong to everyone. A skill
   outside the class stops at 8, not 12, and costs half as much karma again (both adjustable). Skills already higher are
   kept. Hired runners follow their own class.
+
+- Hired mages save their strength and use their guns.
+  A Mage or Shaman you aren't controlling draws their gun once their stun bar is down to 8 of 10 (adjustable, 2 to 10; at 10 they always shoot), not only
+  when the next spell could knock them out. They still heal, and without a gun and ammunition they cast for as long as they can.
+  Their own spells seldom stun them, so below 10 you'll seldom see it.
 
 - Quick spell switch. (On by default)
   With a spell in hand, hold B and press C to take up the next spell in your book, at its full force. C alone still
