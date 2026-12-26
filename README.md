@@ -27,8 +27,9 @@ To change your mind later, load the patched ROM again: the patcher finds what's 
 - **The early streets:** better jobs from Gunderson, more for your trouble from Reed and Strouther, and treasure in the abandoned buildings.
 - **Corporate buildings:** locked safes with each corporation's own loot, passkeys that stop at level 3, raids with no job in hand, a database terminal that names the package's floor, shorter alarms, and karma for opening locks with Electronics.
 - **The Matrix:** a new Decker who is good at decking, and optional changes to the A, B and C buttons, Smoke, Medic, Tar, karma and file prices.
+- **The game's own numbers:** set prices, weapons, armor, spells, job pay and enemies yourself. Every number is the original's until you change it.
 
-"Recommended" turns on nearly all the bug fixes, Defragged's balance changes, most of the Matrix changes, and a faster start: no SEGA and FASA screens, and a quicker title. Three more buttons add to whatever is ticked: "+ Early street balance" the jobs and the treasure, "+ Early Matrix balance" the better Deckers, and "+ Game balance" the corporate buildings' changes. If you're not sure what you want, open the patcher's "I want to…" list: it names the changes for each aim and adds them for you. [CHANGES.md](CHANGES.md) explains every one.
+"Recommended" turns on nearly all the bug fixes, Defragged's balance changes, most of the Matrix changes, hired runners who shoot from farther away, and a faster start: no SEGA and FASA screens, and a quicker title. Three more buttons add to whatever is ticked: "+ Early street balance" the jobs and the treasure, "+ Early Matrix balance" the better Deckers, and "+ Game balance" the corporate buildings' changes. If you're not sure what you want, open the patcher's "I want to…" list: it names the changes for each aim and adds them for you. [CHANGES.md](CHANGES.md) explains every one.
 
 ## Getting started in the game
 

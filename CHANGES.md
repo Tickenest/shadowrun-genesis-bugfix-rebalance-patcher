@@ -147,6 +147,8 @@ COMBAT AND MAGIC
 
 - A magician runner you weren't controlling cast Heal Wounds at a badly hurt runner behind a wall, failed, and tried again every turn. Now they heal only someone they can see, or themselves, and otherwise fight on.
 
+- A runner you weren't controlling, or an enemy, with a gun and a target almost on top of them often held their fire until someone else had shot.
+
 - A magician runner putting a spell away for a gun took an empty slot before it instead, and fought bare-handed.
 
 - A hired runner given the Electronic Kit or Enchanted Dagger to hold fired it like a gun (endless shots, or every clip wasted); now it puts it away and fights bare-handed.
@@ -606,6 +608,11 @@ THE REST
   outside the class stops at 8, not 12, and costs half as much karma again (both adjustable). Skills already higher are
   kept. Hired runners follow their own class.
 
+- Hired runners open fire from farther away. (On by default)
+  Runners you aren't controlling only shot at a target within about 120 pixels, or 90 on the offensive, and held their fire while
+  walking up to it; enemies soon shoot from any distance. Now they shoot at anyone in sight within 160 pixels (adjustable,
+  120 to 200; above 170 they may shoot at someone behind a wall). In Full Defense they don't fight, as before.
+
 - Hired mages save their strength and use their guns.
   A Mage or Shaman you aren't controlling draws their gun once their stun bar is down to 8 of 10 (adjustable, 2 to 10; at 10 they always shoot), not only
   when the next spell could knock them out. They still heal, and without a gun and ammunition they cast for as long as they can.
@@ -626,3 +633,8 @@ THE REST
 
 - Party invulnerable, from Defragged. (Off by default; for testing only)
   Your runners take no damage, and casting doesn't tire them.
+
+## The game's own numbers
+
+The patcher can also change 488 numbers in the game's own tables: weapons, armor, item and cyberware prices, spells, job pay and
+enemies. They're all the original's until you change them, and none of them has been play-tested at other values.
