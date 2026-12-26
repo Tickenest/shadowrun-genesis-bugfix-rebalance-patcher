@@ -484,6 +484,28 @@ THE MATRIX
   goes on past your data files to your programs, each with its level and size. The answer starts on No; Yes deletes the program
   and frees its storage. Shops sell most programs again from level 1; Rebound and Degrade come only from Wilma Temmenhoff (level 3) and Kipp David (level 6).
 
+- New Matrix maps, in three sets. (Off by default)
+  For those who know the original's 25 systems by heart. Each system keeps its own nodes, with the same contents, security and IC, each
+  as many steps from the entrance as before. What changes is where they are and which ones connect. The safest ways from the entrance to
+  the CPU and the datastores meet about as much IC. From a terminal inside a building the CPU is about as far as it was, but a datastore
+  can be easier or harder to reach. The smallest systems can't change much, and two keep the same connections. If you explore
+  instead of taking the shortest way, you can meet somewhat more IC than on the original maps. You can switch in the middle of a game.
+
+- Simpler Matrix help from inside a building. (Off by default)
+  Almost half of the original's Slave Modules do nothing when you turn them off, and a corporate building's terminals enter its system at
+  different I/O Ports, some far from any useful module. With this there are only two kinds: Security Cntrl turns off the
+  cameras and ends the alarm (though one that was sounding when you jacked in starts again when you jack out, as in the original: see the
+  next one), and Maglocks opens the locked doors. All of a building's terminals enter at the same I/O Port, with one of each kind 1 to 3
+  nodes away. Each node's security and IC stay the same. On some floors, mostly Ares's, the CPU and the datastores are farther away than
+  before. The two kinds are also what you find on runs from the city. Made to go with the new maps, and works with the original ones too.
+
+- Turning off a building's security stops its alarms for good. (Off by default)
+  In the original, shutting off Security Cntrl through the Matrix ends an alarm and the cameras, but a loud gun or a failed trick soon sets
+  off a new one, and an alarm that was sounding when you jacked in starts again when you jack out, unless you cancelled the alert at the
+  CPU. With this, nothing sets off an alarm in that building until you leave it. Crashing the CPU does the same. Guards still patrol, and
+  one who catches you still fights. The Security Terminal works as before. A few texts still say that an alarm goes off when none does.
+  The story's own alarm at Renraku's safe still sounds, and after it the building's alarms work again.
+
 - More beginner Matrix work from Mortimer Reed.
   One in 8 of his offers is a simple Matrix run. Now 2 in 8 are: the second, from 425 nuyen and 2 karma, takes the place of his ghoul bounty.
 
