@@ -137,6 +137,12 @@ COMBAT AND MAGIC
   twice and some skipped a frame. (No visible effect was seen in testing; it's fixed because the
   double updates run timers and movement twice.)
 
+- Enemies got free shots while the menu closed.
+  When you close the menu or finish a talk during a fight, the game runs about half a second of the fight before the picture
+  is back and the buttons work, and enemies could shoot in it. You could heal and be hit again before seeing anything. Now the
+  fight stands still until you can act, for your runners too, so it's no free reload either. The same goes when you arrive in
+  a place where a fight is already on. A shot already in the air still lands. It doesn't make enemies any weaker.
+
 - The Smartlink never sped up reloading.
   The game worked out the faster reload for a smartgun with a Smartlink, then stored it where
   nothing reads it. Now it works. For the AI's runners it halves the wait, or for guns with a slow
