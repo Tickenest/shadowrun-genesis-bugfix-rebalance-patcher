@@ -613,6 +613,11 @@ CORPORATE BUILDINGS
 - Electronics can spot corporate traps.
   Hidden cameras, floor sensors and laser fields test your party's average Quickness. Now your party's best Electronics is used instead when it's higher.
 
+- Invisibility only fools eyes.
+  While your leader is invisible, the original brings no chance meeting of any kind. Now, in corporate buildings, what doesn't go by sight still
+  comes: hidden cameras, floor sensors, laser fields, Hell Hounds, security mages, open security panels and database terminals. Patrolling guards,
+  clerks, scientists and Company Men still pass you by. If one of these sets off the alarm, its guards fight you, invisible or not.
+
 - A way out of Mitsuhama's back lift.
   The only way out of its floors was a level 4 door. Now the door by the lift on the third and fourth floors is level 3, so a level 3 passkey always gets you out, and in to those rooms' safes.
 
