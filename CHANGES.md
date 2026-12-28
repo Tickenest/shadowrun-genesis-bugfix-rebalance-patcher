@@ -618,7 +618,8 @@ CORPORATE BUILDINGS
 
 - Break into corporate buildings without a job.
   With no job in hand (or only a ghoul bounty), a corporation's door, or Lone Star's, offers to break in. Inside it's as on a job, with
-  no package and no pay. Lone Star's heat rises as you break in: 1 for a corporation, 3 for Lone Star's offices (the patcher sets both).
+  no package and no pay, and nobody inside names a floor for one. Lone Star's heat rises as you
+  break in: 1 for a corporation, 3 for Lone Star's offices (the patcher sets both).
 
 - Search the database from a building's terminals.
   The single terminals in corporate buildings offer Database beside Cyberspace: your best Computer against 5, 2 or more
