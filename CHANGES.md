@@ -492,8 +492,9 @@ THE MATRIX
 
 - New Matrix maps, in three sets. (Off by default)
   For those who know the original's 25 systems by heart. Each system keeps its own nodes, with the same contents, security and IC, each
-  as many steps from the entrance as before. What changes is where they are and which ones connect. The safest ways from the entrance to
-  the CPU and the datastores meet about as much IC. From a terminal inside a building the CPU is about as far as it was, but a datastore
+  as many steps from the entrance as before. What changes is where they are and which ones connect; about 7 connections in 10 are
+  the original's, and there are some more of them. Where a system has a department that suits a file or module in the right place, it is
+  behind it, a little more often than in the original. The safest ways from the entrance to the CPU and the datastores meet about as much IC. From a terminal inside a building the CPU is about as far as it was, but a datastore
   can be easier or harder to reach. The smallest systems can't change much, and two keep the same connections. If you explore
   instead of taking the shortest way, you can meet somewhat more IC than on the original maps. You can switch in the middle of a game.
 
@@ -549,6 +550,10 @@ THE STREETS AND STREET JOBS
 
 - Street enemies drop more nuyen.
   On the streets of Redmond and Puyallup, half of those who fall drop nuyen, 50 or 30. In the original 3 in 10 do, 25 or 10. Medkits drop as often as before.
+
+- Gangs drop things in their hideouts.
+  On a Johnson's job against a gang, those who fall can drop what enemies on that district's streets do: nuyen or a medkit in Redmond and
+  Puyallup, nuyen, clips or their own gun in Penumbra. In the original they never drop anything.
 
 - More ghouls on a ghoul bounty.
   While you're on a bounty, the abandoned buildings where ghouls live check for an attack every 13 seconds, not 17. Two in three of the
