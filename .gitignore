@@ -6,4 +6,5 @@
 *.sav
 *.ips
 *.zip
+!Dead-on-Paper-v*.zip
 Shadowrun*.md
