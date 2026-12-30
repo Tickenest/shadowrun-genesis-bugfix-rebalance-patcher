@@ -10,7 +10,7 @@ It runs in your browser, and your ROM is never uploaded. You can also download `
 
 The same page can also turn your Shadowrun ROM into **Dead on Paper**: a complete new story with its own cast and three endings. You were dead for eleven minutes, and now somebody is using your name. You don't need to know the original.
 
-Load your ROM, pick "Dead on Paper" and press "Make Dead on Paper". It's ready to play as designed. Its settings are optional, and few players need them. It has its own saves, and the ROM is 4 MB, twice the original's size. The story hasn't yet been played from start to finish without test shortcuts, so reports are very welcome.
+Load your ROM, pick "Dead on Paper" and press "Make Dead on Paper". It's ready to play as designed. Its settings are optional, and few players need them. It has its own saves, and the ROM is 4 MB, twice the original's size. Reports are very welcome.
 
 Prefer your own patching program? [Dead-on-Paper-v1.0.bps](Dead-on-Paper-v1.0.bps) makes the same game, without the settings. It needs the plain 2 MB ROM described below, not an `.smd` dump or a ROM that's already patched. To change settings afterwards, load the finished game on the page.
 
