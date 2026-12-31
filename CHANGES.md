@@ -371,6 +371,10 @@ DECKING
 
 - Jacking out during Slow made the next run's first Attack fire Slow instead.
 
+- The shop's descriptions of deck stats were vague, and Evasion's was wrong: it does nothing against IC attacks. It makes your
+  Attack, Slow and Degrade work better, and makes it harder for Trace IC to lock on. The descriptions of Evasion, Masking, Sensors,
+  the MPCP and Response now say what each one does. Only the text changes.
+
 - Jacking out while Slow's shot was flying let it land in the next run.
 
 - Jacking out while Degrade was flying froze it; the next run's Degrade picked it up and landed early.
